@@ -5,7 +5,7 @@
 프론트엔드와 백엔드가 만나는 인터페이스에 관심이 많습니다<br/>
 국어국문학 전공의 언어 감각을 STT 교정 로직과 기술 문서화에 연결합니다.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-site-06b6d4?style=for-the-badge&logo=vercel&logoColor=white&labelColor=555555)](https://portfolio.devslab.uk/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-site-06b6d4?style=for-the-badge&logo=vercel&logoColor=white&labelColor=555555)](https://portfolio.devslab.uk/?utem_source=mygithubreadme)
 
 </div>
 
